@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "product": "TimeRing",
+  "channel": "stable",
+  "version": "0.0.0",
+  "versionCode": 0,
+  "publishedAt": null,
+  "mandatory": false,
+  "minSupportedVersion": null,
+  "platform": "windows-x64",
+  "packageUrl": null,
+  "sha256": null,
+  "sizeBytes": null,
+  "releaseNotesUrl": null
+}
